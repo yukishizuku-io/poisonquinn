@@ -1,8 +1,6 @@
-# 👋 Hey, I'm yukishizuku-io
+# 👋 Hey, I'm yukishizuku-io  (SOMAIA ISLAM ZAARA)
 
 A beginner builder learning how code, web pages, and small hardware projects work—writing things in plain words like it's day one.
-
-<!-- Optional banner or GIF: drag-and-drop an image/GIF into GitHub's editor to replace this line -->
 
 ## 🙋 About Me
 * **Who I am:** Someone learning software and hardware step by step.
