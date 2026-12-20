@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Somaia Islam Zaara | Portfolio</title>
+<meta name="description" content="Software Engineering with AI student. Cybersecurity, programming languages, creative things.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav glass">
+  <a href="#home" class="logo">Zaara<span>.</span></a>
+  <nav id="menu">
+    <a href="#about">About</a><a href="#learning">Learning</a><a href="#projects">Projects</a><a href="#escape">Escape</a>
+    <a href="#creative">Creative</a><a href="#notmything">Not my thing</a><a href="#academics">Academics</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" class="icon-btn" aria-label="Toggle theme">🌙</button>
+  <a href="#contact" class="btn small">Hire me</a>
+  <button id="burger" class="icon-btn burger" aria-label="Menu">☰</button>
+</header>
+
+<!-- 1. HERO (cover video = assets/cover.mp4, round pic = assets/hero.jpg) -->
+<section id="home" class="hero">
+  <video class="cover" src="assets/cover.mp4" poster="assets/hero.jpg" autoplay muted loop playsinline></video>
+  <div class="veil"></div>
+  <div class="hero-in reveal">
+    <img class="round glow" src="assets/hero.jpg" alt="Frieren in icy blue">
+    <div class="hero-text">
+      <p class="eyebrow">❄ Software Engineering × AI × Cybersecurity</p>
+      <h1>Hey, it's <span class="grad">Somaia Zaara</span></h1>
+      <p class="lead">Unlearning the noise, decoding the logic. I build clean, quiet software and break it on purpose to learn how it works.</p>
+      <div class="row">
+        <a href="#contact" class="btn">Hire me</a>
+        <a href="#learning" class="btn ghost">What I'm building</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="spot" id="spot"></div>
+
+<!-- 2. ABOUT -->
+<section id="about"><div class="frame glass">
+  <h2 class="reveal">About <span class="grad">me</span></h2>
+  <div class="glass card wide reveal">
+    <p>B.Sc. student in Software Engineering at Daffodil International University (Batch 48). I like systems that are logical, secure and calm to look at. Currently deep in Python, C++, Java, Linux and the basics of AI and cybersecurity.</p>
+    <div class="chips"><span>Python</span><span>C++</span><span>Java</span><span>Cybersecurity</span><span>AI &amp; ML</span><span>Linux</span></div>
+  </div>
+</div></section>
+
+<!-- 3. LEARNING + PROJECTS (round pic = assets/html.jpg) -->
+<section id="learning"><div class="frame glass">
+  <h2 class="reveal">Learning <span class="grad">&amp; building</span></h2>
+  <div class="split reveal">
+    <img class="round glow" src="assets/html.jpg" alt="Frieren holding an HTML CSS book">
+    <div class="grid2">
+      <div class="glass card"><h3>🌐 HTML + CSS</h3><p>Semantic layouts, glassmorphism, responsive design, themes.</p><em>learning</em></div>
+      <div class="glass card"><h3>⚡ JavaScript</h3><p>Interactivity, DOM, small tools.</p><em>learning</em></div>
+      <div class="glass card"><h3>🐍 Python</h3><p>Problem solving and scripting.</p><em>learning</em></div>
+      <div class="glass card"><h3>🧩 Django</h3><p>Backend, models, views, auth.</p><em>learning</em></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 3b. PROJECTS: edit projects.js only -->
+<section id="projects"><div class="frame glass">
+  <h2 class="reveal">What I've <span class="grad">built</span></h2>
+  <div class="grid-proj reveal" id="proj-grid"></div>
+</div></section>
+
+<!-- 4. ESCAPE ZONES (anime.gif, art.jpg, dance.jpg) -->
+<section id="escape"><div class="frame glass">
+  <h2 class="reveal">My <span class="grad">escape zones</span></h2>
+  <div class="grid3">
+    <article class="glass card pic reveal"><img src="assets/anime.gif" alt="Anime"><h3>Anime</h3><p>Where stories hit harder than lectures.</p></article>
+    <article class="glass card pic reveal"><img src="assets/art.jpg" alt="Art"><h3>Art</h3><p>Lines, colours and quiet hours.</p></article>
+    <article class="glass card pic reveal"><img src="assets/dance.jpg" alt="Dancing"><h3>Dancing</h3><p>Brain off, music on.</p></article>
+  </div>
+</div></section>
+
+<!-- 5. THINGS I LOVE (cat.jpg, square) -->
+<section id="love"><div class="frame glass">
+  <h2 class="reveal">Things I <span class="grad">love</span></h2>
+  <div class="glass card wide split2 reveal">
+    <img class="sq" src="assets/cat.jpg" alt="Frieren with a cat">
+    <div><h3>🐱 Kitties. Only kitties.</h3><p>I only communicate with kittens. Humans can leave a message after the meow.</p></div>
+  </div>
+</div></section>
+
+<!-- 6. CREATIVE THINGS (highlight, creative.jpg) -->
+<section id="creative"><div class="frame glass">
+  <h2 class="reveal">Creative <span class="grad">things</span></h2>
+  <div class="glass card wide hl split2 reveal">
+    <img class="sq" src="assets/creative.jpg" alt="Frieren in a fur hat">
+    <div>
+      <h3>✨ Where logic gets weird (in a good way)</h3>
+      <p>Interfaces with a mood, themes that switch personality, small animated ideas, art and anime-inspired design. The creative side is why my code looks the way it does.</p>
+      <div class="chips"><span>UI mood</span><span>Glass &amp; snow</span><span>Animation</span><span>Art</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 7. NOT MY THING (cry.jpg, round) -->
+<section id="notmything"><div class="frame glass">
+  <h2 class="reveal">Not <span class="grad">my thing</span></h2>
+  <div class="split reveal">
+    <img class="round glow" src="assets/cry.jpg" alt="Crying Frieren">
+    <div class="grid2">
+      <div class="glass card full"><h3>🍚 Being hungry</h3><p>If my stomach is empty, my brain is on airplane mode. Feed me first, ask questions later.</p></div>
+      <div class="glass card"><h3>📞 Needless calls</h3><p>That could have been a message. Or telepathy.</p></div>
+      <div class="glass card"><h3>💬 Small talk</h3><p>A simple "okay" can end it.</p></div>
+      <div class="glass card"><h3>👥 Group projects</h3><p>Where "teamwork" means me, 3 AM, alone.</p></div>
+      <div class="glass card"><h3>🙃 Internal jokes</h3><p>If I wasn't there, I'm not laughing.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 8. ACADEMICS: 3D diary -->
+<section id="academics"><div class="frame glass">
+  <h2 class="reveal">Academic <span class="grad">diary</span></h2>
+  <p class="sub reveal">Tap the page or use the arrows to turn it.</p>
+  <div class="book reveal" id="book">
+    <div class="leaf cover-leaf"><div class="pg center"><small>DIARY</small><h3>Zaara's Academic Diary</h3><p>B.Sc. in Software Engineering</p><p class="muted">tap to open →</p></div></div>
+    <div class="leaf"><div class="pg"><h3>🎓 Daffodil International University</h3><p>B.Sc. in Software Engineering</p><p class="muted">Batch 48</p><p><a href="https://daffodilvarsity.edu.bd/" target="_blank" rel="noopener">daffodilvarsity.edu.bd ↗</a></p></div></div>
+    <div class="leaf"><div class="pg"><h3>📖 1st Semester (Summer 2026)</h3><p><b>SGPA 4.00 / 4.00</b> · 13 credits</p>
+      <table><tr><th>Code</th><th>Course</th><th>Gr</th></tr>
+      <tr><td>ENG 101</td><td>English I</td><td>A+</td></tr>
+      <tr><td>BNS 101</td><td>Bangladesh Studies</td><td>A+</td></tr>
+      <tr><td>SE 113</td><td>Intro to Software Eng.</td><td>A+</td></tr>
+      <tr><td>SE 111</td><td>Computer Fundamentals</td><td>A+</td></tr>
+      <tr><td>SE 112</td><td>Comp. Fundamentals Lab</td><td>A+</td></tr></table></div></div>
+    <div class="leaf"><div class="pg"><h3>⏳ 2nd Semester</h3><p class="badge">CURRENTLY ONGOING</p><p>Core algorithms, data structures and software systems. Grades not published yet.</p></div></div>
+    <div class="leaf"><div class="pg"><h3>🏫 Before university</h3><p><b>Military Collegiate School Khulna</b><br><a href="https://mcsk.edu.bd/" target="_blank" rel="noopener">mcsk.edu.bd ↗</a></p><p><b>Savar Cantonment Public School &amp; College</b><br><a href="https://scpsc.edu.bd/" target="_blank" rel="noopener">scpsc.edu.bd ↗</a></p></div></div>
+    <div class="leaf last"><div class="pg center"><h3>To be continued…</h3><p class="muted">Next page is still being written 🌿</p></div></div>
+  </div>
+  <div class="row center"><button class="btn ghost" id="prev">←</button><span id="pn" class="muted">1 / 7</span><button class="btn ghost" id="next">→</button></div>
+</div></section>
+
+<!-- 9. CONTACT (round pic = assets/boom.jpg) -->
+<section id="contact"><div class="frame glass">
+  <h2 class="reveal">Contact <span class="grad">me</span></h2>
+  <div class="split reveal">
+    <img class="round glow" src="assets/boom.jpg" alt="Explosion">
+    <div class="glass card form">
+      <h3>💥 Open for internships, collabs &amp; hiring</h3>
+      <label>Name<input id="nm" placeholder="Your name"></label>
+      <label>Message<textarea id="ms" rows="3" placeholder="Say hi, or hire me…"></textarea></label>
+      <div class="row">
+        <button class="btn" onclick="send('wa')">WhatsApp</button>
+        <button class="btn ghost" onclick="send('sms')">SMS</button>
+        <button class="btn ghost" onclick="send('mail')">Email</button>
+      </div>
+      <div class="chips socials">
+        <a href="https://github.com/kiyoshimizushizuku" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/somaia-islam-zaara-3516b3446" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/_._aember_._" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/atrytoneheree" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://pin.it/71Z2zweHb" target="_blank" rel="noopener">Pinterest</a>
+        <a href="https://discord.gg/k3rRw89U" target="_blank" rel="noopener">Discord</a>
+        <a href="https://x.com/atrytonehere" target="_blank" rel="noopener">X</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<footer>© 2026 Somaia Islam Zaara · made with HTML, CSS &amp; JavaScript ❄</footer>
+<script src="projects.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
