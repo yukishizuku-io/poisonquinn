@@ -18,11 +18,10 @@ A beginner builder learning how code, web pages, and small hardware projects wor
 * **meowty_s_miumiu** — An ASCII cat that forms from noise on a 2D canvas with zoom and click/drag interactions.
 * **poisonquinn** — A dark, minimal entry card/gateway experiment.
 
-
 ## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yukishizuku-io&show_icons=true&theme=tokyonight)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=yukishizuku-io&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yukishizuku-io&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yukishizuku-io&show_icons=true&bg_color=0f172a&title_color=bae6fd&text_color=e0f2fe&icon_color=7dd3fc&border_color=38bdf8&hide_border=false)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=yukishizuku-io&background=0f172a&border=38bdf8&ring=7dd3fc&fire=bae6fd&currStreakNum=f0f9ff&sideNums=e0f2fe&currStreakLabel=7dd3fc&sideLabels=bae6fd&dates=94a3b8)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yukishizuku-io&layout=compact&bg_color=0f172a&title_color=bae6fd&text_color=e0f2fe&border_color=38bdf8&hide_border=false)
 
 ## 🎲 Fun Facts & Personality
 * I still double-check basic Git commands—and that's normal.
