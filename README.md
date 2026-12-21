@@ -2,6 +2,8 @@
 
 # hi, i'm Zaara ❄️
 
+<img width="72" height="72" alt="ami" src="https://github.com/user-attachments/assets/f407ab7f-477c-4522-b660-170aa03f8e9d" />
+
 **Somaia Islam Zaara** · 2nd semester, Software Engineering @ DIU
 
 *i make small things that feel alive.*
